@@ -1,0 +1,10 @@
+.rest{
+    font-size: 15px
+}
+
+.rad{
+    line-height: 50px
+}
+
+
+@import "tailwindcss"; 
